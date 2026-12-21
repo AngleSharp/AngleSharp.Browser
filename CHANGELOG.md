@@ -1,3 +1,9 @@
+# 0.3.1
+
+Released on Monday, December 21 2026.
+
+- Updated to most recent dependency versions
+
 # 0.3.0
 
 Released on Tuesday, November 24 2026.
